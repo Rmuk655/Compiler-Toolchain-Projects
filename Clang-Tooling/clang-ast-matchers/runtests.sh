@@ -3,11 +3,11 @@
 # compare its stdout with tests/expected/<name>.expected. The test inputs have
 # no #include, because the matchers also match declarations that come from headers.
 # Simple_Pass is built inside an LLVM source tree, so point this at it:
-#   ./runtests.sh path/to/Simple_Pass   (default: $HOME/llvm-project/build/bin/Simple_Pass)
+#   ./runtests.sh path/to/Simple_Pass   (default: $HOME/llvm-main/build/bin/Simple_Pass)
 # Exits 0 with a SKIP message if the tool has not been built.
 set -u
 root=$(cd "$(dirname "$0")" && pwd)
-bin=${1:-$HOME/llvm-project/build/bin/Simple_Pass}
+bin=${1:-$HOME/llvm-main/build/bin/Simple_Pass}
 if [ ! -x "$bin" ]; then
     echo "SKIP: $bin not found (build Simple_Pass inside an LLVM tree first)"
     exit 0

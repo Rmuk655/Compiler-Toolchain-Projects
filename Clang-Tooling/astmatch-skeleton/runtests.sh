@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 # Syntax-check astmatch.cpp against the clang headers of an LLVM source tree.
 # The skeleton has no matchers yet, so this only checks that it compiles.
-#   LLVM_TREE=path/to/llvm-project ./runtests.sh   (default: $HOME/llvm-project)
+#   LLVM_TREE=path/to/llvm-project ./runtests.sh   (default: $HOME/llvm-main)
 # Exits 0 with a SKIP message if the tree or its build directory is missing.
 set -u
 root=$(cd "$(dirname "$0")" && pwd)
-tree=${LLVM_TREE:-$HOME/llvm-project}
+tree=${LLVM_TREE:-$HOME/llvm-main}
 if [ ! -d "$tree/clang/include" ] || [ ! -d "$tree/build/tools/clang/include" ]; then
     echo "SKIP: no built LLVM tree at $tree"
     exit 0
