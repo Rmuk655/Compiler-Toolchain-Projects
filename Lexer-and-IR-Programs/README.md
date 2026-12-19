@@ -4,7 +4,7 @@ Compiler learning work: a Flex lexer and hand-written LLVM IR for small C and C+
 
 | Folder | Contents | Tools |
 |---|---|---|
-| [`Lexer-Project/`](Lexer-Project) | Lexer for a small "pp" language (labels, keywords, data types, identifiers, numbers, strings with escapes, operators, scope brackets), with 12 test inputs and expected token streams | Flex, GCC |
+| [`Lexer-Project/`](Lexer-Project) | Lexer for a small "pp" language (labels, keywords, data types, identifiers, numbers, strings with escapes, operators, scope brackets), with 20 test inputs and expected token streams | Flex, GCC |
 | [`LLVM-IR-Project/`](LLVM-IR-Project) | C and C++ programs with the LLVM IR Clang generates for them | Clang / LLVM |
 
 ## Lexer
@@ -26,7 +26,7 @@ for t in test_cases/*.txt; do
 done
 ```
 
-All 12 cases pass with Flex and GCC on Ubuntu; `I3` matches its alternate expected output (the specification allows the brackets either way). The token classes are listed in [`Lexer-Project/README.txt`](Lexer-Project/README.txt).
+All 20 cases pass with Flex and GCC on Ubuntu; `I3` matches its alternate expected output (the specification allows the brackets either way). The token classes are listed in [`Lexer-Project/README.txt`](Lexer-Project/README.txt).
 ## Hand-written LLVM IR
 
 Generate the IR for a source file:

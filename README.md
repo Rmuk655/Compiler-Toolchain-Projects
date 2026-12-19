@@ -1,6 +1,6 @@
-# Compiler Construction
+# Compiler Toolchain Projects
 
-[![CI](https://github.com/Rmuk655/Compiler-Construction/actions/workflows/ci.yml/badge.svg)](https://github.com/Rmuk655/Compiler-Construction/actions/workflows/ci.yml)
+[![CI](https://github.com/Rmuk655/Compiler-Toolchain-Projects/actions/workflows/ci.yml/badge.svg)](https://github.com/Rmuk655/Compiler-Toolchain-Projects/actions/workflows/ci.yml)
 
 Front ends, intermediate representations and compiler tooling, written in C, C++, Flex, Bison, LLVM and Clang LibTooling. Each project has its own automated checks, and every one runs with `make test` or `ctest`.
 
